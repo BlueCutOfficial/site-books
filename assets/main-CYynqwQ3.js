@@ -1,4 +1,4 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/-embroider-route-entrypoint-C1LNuRvm.js","assets/index-6jsjZ7FN.js","assets/-embroider-route-entrypoint-CTJEC72z.js"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/-embroider-route-entrypoint-CkAQdyYT.js","assets/index-Be3UHa07.js","assets/-embroider-route-entrypoint-BnGfCyid.js"])))=>i.map(i=>d[i]);
 true&&(function polyfill() {
   const relList = document.createElement("link").relList;
   if (relList && relList.supports && relList.supports("modulepreload")) {
@@ -44010,12 +44010,12 @@ let exportFastbootModules = {};
 window._embroiderRouteBundles_ = [{
   names: ["livres"],
   load: function () {
-    return __vitePreload(() => import('./-embroider-route-entrypoint-C1LNuRvm.js'),true?__vite__mapDeps([0,1]):void 0);
+    return __vitePreload(() => import('./-embroider-route-entrypoint-CkAQdyYT.js'),true?__vite__mapDeps([0,1]):void 0);
   }
 }, {
   names: ["que-choisir"],
   load: function () {
-    return __vitePreload(() => import('./-embroider-route-entrypoint-CTJEC72z.js'),true?__vite__mapDeps([2,1]):void 0);
+    return __vitePreload(() => import('./-embroider-route-entrypoint-BnGfCyid.js'),true?__vite__mapDeps([2,1]):void 0);
   }
 }];
 const compatModules = Object.assign({}, implicitModules, {
