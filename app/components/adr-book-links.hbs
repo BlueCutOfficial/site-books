@@ -1,8 +1,12 @@
 <div class="book-links">
-  <AdrShopButton @link={{@bookLink}}>
-    Commander le livre ({{@price}}€)
-  </AdrShopButton>
-  <AdrShopButton @link={{@ebookLink}}>
-    Télécharger l'e-book (0€)
-  </AdrShopButton>
+  {{#if @bookLink}}
+    <AdrShopButton @link={{@bookLink}}>
+      Commander le livre ({{@price}}€)
+    </AdrShopButton>
+  {{/if}}
+  {{#if @ebookLink}}
+    <AdrShopButton @link={{@ebookLink}}>
+      Télécharger l'e-book {{@eprice}}
+    </AdrShopButton>
+  {{/if}}
 </div>
