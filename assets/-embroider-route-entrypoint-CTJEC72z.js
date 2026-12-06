@@ -1,5 +1,5 @@
-import { t as templateFactory, o as on, r as decorateMethodV2, u as action, f as setComponentTemplate, j as templateOnly, s as setModifierManager, w as setOwner, m as modifierCapabilities, x as destroy, c as helper$1, P as PageTitle, L as LinkTo, C as Controller, k as decorateFieldV2, l as tracked, p as initializeDeferredDecorator, y as getQuestions, z as validateScore, B as computeTmpScore, R as Route } from './main-Dk_4TJfL.js';
-import { C as Component } from './index-BQIuWZTH.js';
+import { t as templateFactory, o as on, r as decorateMethodV2, u as action, f as setComponentTemplate, j as templateOnly, s as setModifierManager, w as setOwner, m as modifierCapabilities, x as destroy, c as helper$1, P as PageTitle, L as LinkTo, C as Controller, k as decorateFieldV2, l as tracked, p as initializeDeferredDecorator, y as getQuestions, z as validateScore, B as computeTmpScore, R as Route } from './main-B8Np6I_9.js';
+import { C as Component } from './index-6jsjZ7FN.js';
 
 const TEMPLATE$2 = templateFactory(
 /*

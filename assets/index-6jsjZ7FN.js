@@ -1,4 +1,4 @@
-import { D as BaseComponent, F as setComponentManager, G as EmberGlimmerComponentManager } from './main-Dk_4TJfL.js';
+import { D as BaseComponent, F as setComponentManager, G as EmberGlimmerComponentManager } from './main-B8Np6I_9.js';
 
 let GlimmerComponent = BaseComponent;
 {
