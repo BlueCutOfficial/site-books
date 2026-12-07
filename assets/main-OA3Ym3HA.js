@@ -1,4 +1,4 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/-embroider-route-entrypoint-CkAQdyYT.js","assets/index-Be3UHa07.js","assets/-embroider-route-entrypoint-BnGfCyid.js"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/-embroider-route-entrypoint-DEzbb6Yg.js","assets/index-C9KBDtlA.js","assets/-embroider-route-entrypoint-5dsqhDlZ.js"])))=>i.map(i=>d[i]);
 true&&(function polyfill() {
   const relList = document.createElement("link").relList;
   if (relList && relList.supports && relList.supports("modulepreload")) {
@@ -43970,7 +43970,7 @@ const series = templateFactory(
   <div class="book-background background--classic">
     <div class="pure-u-1 pure-u-sm-1 pure-u-md-12-24 pure-u-lg-10-24">
       <div class="book padding--large">
-        <p>L'Académie des Renards est une série de romans fantasy indépendante. La série compte à ce jour trois romans publiés, dont le premier est disponible au format papier.</p>
+        <p>L'Académie des Renards est une série de romans fantasy indépendante. La série compte à ce jour trois romans publiés, dont deux sont disponibles au format papier.</p>
         <h2>* Les Renards n'ont qu'un terrier</h2>
         <p>Les différentes histoires se déroulent dans un univers unique. Elles peuvent se lire dans n'importe quel ordre, et il arrive d'y croiser des visages familiers de l'une à l'autre. À travers leurs pages, vous partagerez les aventures de nombreuses âmes ayant fréquenté la mystérieuse académie de Tobias Fènnel, et découvrirez le monde qui s'étend au-delà de ses murs.</p>
         <h2>* Les Renards vivent avec leur temps</h2>
@@ -43987,8 +43987,8 @@ const series = templateFactory(
 </div>
 */
 {
-  "id": "93kOAYKF",
-  "block": "[[[1,[28,[32,0],[\"La série - L'Académie des Renards\"],null]],[1,\"\\n\\n\"],[10,0],[14,1,\"series\"],[14,0,\"pure-g\"],[12],[1,\"\\n  \"],[10,0],[14,0,\"book-background background--classic\"],[12],[1,\"\\n    \"],[10,0],[14,0,\"pure-u-1 pure-u-sm-1 pure-u-md-12-24 pure-u-lg-10-24\"],[12],[1,\"\\n      \"],[10,0],[14,0,\"book padding--large\"],[12],[1,\"\\n        \"],[10,2],[12],[1,\"L'Académie des Renards est une série de romans fantasy indépendante. La série compte à ce jour trois romans publiés, dont le premier est disponible au format papier.\"],[13],[1,\"\\n        \"],[10,\"h2\"],[12],[1,\"* Les Renards n'ont qu'un terrier\"],[13],[1,\"\\n        \"],[10,2],[12],[1,\"Les différentes histoires se déroulent dans un univers unique. Elles peuvent se lire dans n'importe quel ordre, et il arrive d'y croiser des visages familiers de l'une à l'autre. À travers leurs pages, vous partagerez les aventures de nombreuses âmes ayant fréquenté la mystérieuse académie de Tobias Fènnel, et découvrirez le monde qui s'étend au-delà de ses murs.\"],[13],[1,\"\\n        \"],[10,\"h2\"],[12],[1,\"* Les Renards vivent avec leur temps\"],[13],[1,\"\\n        \"],[10,2],[12],[1,\"La vraie magie de la fantasy, c'est qu'elle permet de concevoir un univers au service du propos. La flexibilité du genre permet de porter les thèmes actuels et de décrire le monde d'aujourd'hui à travers les plus belles métaphores qui soient.\"],[13],[1,\"\\n        \"],[10,\"h2\"],[12],[1,\"* Les Renards aiment expérimenter\"],[13],[1,\"\\n        \"],[10,2],[12],[1,\"Les histoires de l'académie ne se distinguent pas seulement par le lieu et l'époque en lesquels elles prennent place, elles possèdent aussi leur propre style. Contrairement aux sagas fantasy classiques, chaque narration possède son propre temps, son propre rythme, sa propre ambiance. Ainsi, selon vos goûts et votre âge, certaines histoires pourraient vous parler davantage que d'autres.\"],[13],[1,\"\\n      \"],[13],[1,\"\\n    \"],[13],[1,\"\\n    \"],[10,0],[14,0,\"pure-u-1 pure-u-sm-1 pure-u-md-1-24 pure-u-lg-6-24\"],[12],[1,\"\\n    \"],[13],[1,\"\\n    \"],[10,0],[14,0,\"pure-u-1 pure-u-sm-1 pure-u-md-11-24 pure-u-lg-8-24\"],[12],[1,\"\\n    \"],[13],[1,\"\\n  \"],[13],[1,\"\\n\"],[13]],[],false,[\"div\",\"p\",\"h2\"]]",
+  "id": "7w3UrXRW",
+  "block": "[[[1,[28,[32,0],[\"La série - L'Académie des Renards\"],null]],[1,\"\\n\\n\"],[10,0],[14,1,\"series\"],[14,0,\"pure-g\"],[12],[1,\"\\n  \"],[10,0],[14,0,\"book-background background--classic\"],[12],[1,\"\\n    \"],[10,0],[14,0,\"pure-u-1 pure-u-sm-1 pure-u-md-12-24 pure-u-lg-10-24\"],[12],[1,\"\\n      \"],[10,0],[14,0,\"book padding--large\"],[12],[1,\"\\n        \"],[10,2],[12],[1,\"L'Académie des Renards est une série de romans fantasy indépendante. La série compte à ce jour trois romans publiés, dont deux sont disponibles au format papier.\"],[13],[1,\"\\n        \"],[10,\"h2\"],[12],[1,\"* Les Renards n'ont qu'un terrier\"],[13],[1,\"\\n        \"],[10,2],[12],[1,\"Les différentes histoires se déroulent dans un univers unique. Elles peuvent se lire dans n'importe quel ordre, et il arrive d'y croiser des visages familiers de l'une à l'autre. À travers leurs pages, vous partagerez les aventures de nombreuses âmes ayant fréquenté la mystérieuse académie de Tobias Fènnel, et découvrirez le monde qui s'étend au-delà de ses murs.\"],[13],[1,\"\\n        \"],[10,\"h2\"],[12],[1,\"* Les Renards vivent avec leur temps\"],[13],[1,\"\\n        \"],[10,2],[12],[1,\"La vraie magie de la fantasy, c'est qu'elle permet de concevoir un univers au service du propos. La flexibilité du genre permet de porter les thèmes actuels et de décrire le monde d'aujourd'hui à travers les plus belles métaphores qui soient.\"],[13],[1,\"\\n        \"],[10,\"h2\"],[12],[1,\"* Les Renards aiment expérimenter\"],[13],[1,\"\\n        \"],[10,2],[12],[1,\"Les histoires de l'académie ne se distinguent pas seulement par le lieu et l'époque en lesquels elles prennent place, elles possèdent aussi leur propre style. Contrairement aux sagas fantasy classiques, chaque narration possède son propre temps, son propre rythme, sa propre ambiance. Ainsi, selon vos goûts et votre âge, certaines histoires pourraient vous parler davantage que d'autres.\"],[13],[1,\"\\n      \"],[13],[1,\"\\n    \"],[13],[1,\"\\n    \"],[10,0],[14,0,\"pure-u-1 pure-u-sm-1 pure-u-md-1-24 pure-u-lg-6-24\"],[12],[1,\"\\n    \"],[13],[1,\"\\n    \"],[10,0],[14,0,\"pure-u-1 pure-u-sm-1 pure-u-md-11-24 pure-u-lg-8-24\"],[12],[1,\"\\n    \"],[13],[1,\"\\n  \"],[13],[1,\"\\n\"],[13]],[],false,[\"div\",\"p\",\"h2\"]]",
   "moduleName": "/home/runner/work/site-books/site-books/app/templates/series.hbs",
   "scope": () => [PageTitle],
   "isStrictMode": false
@@ -44010,12 +44010,12 @@ let exportFastbootModules = {};
 window._embroiderRouteBundles_ = [{
   names: ["livres"],
   load: function () {
-    return __vitePreload(() => import('./-embroider-route-entrypoint-CkAQdyYT.js'),true?__vite__mapDeps([0,1]):void 0);
+    return __vitePreload(() => import('./-embroider-route-entrypoint-DEzbb6Yg.js'),true?__vite__mapDeps([0,1]):void 0);
   }
 }, {
   names: ["que-choisir"],
   load: function () {
-    return __vitePreload(() => import('./-embroider-route-entrypoint-BnGfCyid.js'),true?__vite__mapDeps([2,1]):void 0);
+    return __vitePreload(() => import('./-embroider-route-entrypoint-5dsqhDlZ.js'),true?__vite__mapDeps([2,1]):void 0);
   }
 }];
 const compatModules = Object.assign({}, implicitModules, {
